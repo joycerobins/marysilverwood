@@ -1,0 +1,35 @@
+{
+  "contents": {
+    "cms_application_source_included": false,
+    "github_pages_ready": true,
+    "static_site_root": true
+  },
+  "created_at": "2026-12-13T21:36:15.191415+00:00",
+  "paths": {
+    "dist": "../dist",
+    "repo": ".",
+    "snapshot": "../snapshot"
+  },
+  "phase": "repo_shaped",
+  "publish_model": {
+    "branch": "main",
+    "cms_database_is_source_of_truth": true,
+    "customer_repo_is_source_of_truth": false,
+    "github_pages_base_path": "/marysilverwood",
+    "github_pages_source": "root",
+    "github_publish_implemented": false,
+    "replace_previous_generated_contents": true,
+    "repo_scope": "one_persistent_repo_per_customer_website"
+  },
+  "run_id": "export-20261213213605-b4132b67",
+  "settings": {
+    "base_path": "/marysilverwood",
+    "public_site_url": "https://joycerobins.github.io",
+    "target": "github_pages"
+  },
+  "site": {
+    "name": "Mary Silverwood",
+    "slug": "mary-silverwood"
+  },
+  "source_phase": "snapshot_and_media_copy"
+}
