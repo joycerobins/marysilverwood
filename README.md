@@ -2,7 +2,7 @@
 
 This repository root contains generated static website files for GitHub Pages.
 
-- Export run: `export-20261213222003-8196801d`
+- Export run: `export-20261214031202-9283735d`
 - Publish source: root of `main`
 - Editable source of truth: FaberMax CMS database / project backup
 - Customer repo role: current published site target
